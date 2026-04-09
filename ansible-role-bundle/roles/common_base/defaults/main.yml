@@ -1,0 +1,11 @@
+---
+common_base_packages:
+  - curl
+  - git
+  - vim
+
+common_base_manage_marker_file: true
+common_base_marker_file: /etc/common-base.conf
+common_base_marker_content: |
+  managed_by=ansible
+  role=common_base
